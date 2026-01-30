@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Intramurals team checker</title>
+
+  <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+
+  <style>
+     body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #dbecfa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: white;
+      width: 420px;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .question {
+      text-align: left;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+
+    select {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      margin-bottom: 15px;
+    }
+
+    .radio-group {
+      margin-bottom: 10px;
+    }
+
+   button {
+      background-color: #99c2ff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    #output {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    img {
+      margin-top: 15px;
+      width: 200px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h2>Intramurals Team Checker</h2>
+
+    <div class="question">
+      Are you done with the online registration?<br>
+      <div class="radio-group">
+        <input type="radio" name="registration" value="Yes"> Yes
+        <input type="radio" name="registration" value="No"> No
+      </div>
+    </div>
+
+    <div class="question">
+      Do you have the medical clearance from the clinic?<br>
+      <div class="radio-group">
+        <input type="radio" name="medical" value="Yes"> Yes
+        <input type="radio" name="medical" value="No"> No
+      </div>
+    </div>
+
+    <div class="question">
+      What's your Grade & Section?
+    </div>
+
+    <select id="grade_level">
+      <option value="">Select Section:</option>
+      <option value="7">7</option>
+      <option value="8">8</option>
+      <option value="9">9</option>
+      <option value="10">10</option>
+    </select>
+
+    <select id="team">
+      <option value="">Select Team</option>
+      <option value="Ruby">Ruby</option>
+      <option value="Sapphire">Sapphire</option>
+      <option value="Emerald">Emerald</option>
+      <option value="Topaz">Topaz</option>
+      <option value="Topaz">Jade</option>
+    </select>
+
+    <button id="signupBtn">Sign up</button>
+
+
+    <div id="output"></div>
+    <img id="team_img" src="" alt="">
+  </div>
+
+  <script type="py" src="main.py"></script>
+
+</body>
+</html>
